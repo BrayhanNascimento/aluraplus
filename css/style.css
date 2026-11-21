@@ -1,0 +1,55 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(../fontes/Inter_28pt-Regular.ttf)format("truetype");
+    font-style: normal;
+    font-display: swap;
+    font-weight: bold;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    --branco-principal: #ffffff;
+    --cinza-secundario: #c0c0c0;
+    --botao-azul: #167bf7;
+    --cor-de-fundo: #00030c;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco-principal);
+}
+
+main {
+    background-image: url("/imgs/Background.png");
+    background-position: top right;
+    background-repeat: no-repeat;
+
+    height: 680px;
+}
+
+main #separacao {
+    width: 588px;
+    height: 481px;
+    margin: 125px 788px 124px 64px;
+}
+
+h1 {
+    font-family: 'Inter';
+    font-weight: bold;
+    font-size: 28px;
+    width: 590px;
+    height: 102px;
+
+}
+
+main #combo {
+    height: 100px;
+    width: 348px;
+    margin: 22px 0 0 188px;
+}
