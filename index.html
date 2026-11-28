@@ -7,53 +7,76 @@
     <title>Alura Plus</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="#">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <main>
 
         <section class="container principal">
-            <div class="combos">
-            <h1>Com o combo+, você pode aproveitar a Alura+ e o Alura Língua por um preço único.</h1>
+            <div class="container__caixa">
+                <h1 class="container__titulo">Com o combo+, você pode aproveitar a Alura+ e o Alura Língua por um preço
+                    único.</h1>
 
-            <img id="combo" src="/imgs/Combo.png" rel="icon alura+ aluralíngua">
-            <a href="cursos.alura.com.br" class="botao-container">Assine por 12x de R$ 120,00*</a>
-            <a href="#" class="container-botao"> Assinar somente o Alura+ </a>
-            <p id="pmain">*O preço pode variar caso a assinatura seja feita em outros planos.</p>
+                <img src="/imgs/Combo.png" rel="icon alura+ aluralíngua" class="container__imagem">
+                <a href="cursos.alura.com.br" class="container__botao">Assine por 12x de R$ 120,00*</a>
+                <a href="#" class="container__botao botao_secundario"> Assinar somente o Alura+ </a>
+                <p class="container__aviso">*O preço pode variar caso a assinatura seja feita em outros planos.</p>
+
             </div>
         </section>
 
     </main>
 
-    <section id="assista do seu jeito">
-        <img src="/imgs/Plataformas.png" alt="Plataforma em computador e celular, demonstração">
-        <h2> Assista do seu jeito</h2>
-        <p>Aproveite a tela grande da TV ou assista no tablet, laptop, celular e outros aparelhos. Nossa seleção de
-            cursos não para de crescer.</p>
+    <section class="container secundario">
+        <img src="/imgs/Plataformas.png" alt="Plataforma em computador e celular, demonstração"
+            class="secundario__imagem">
+        <div class="container__descricao">
+            <h2 class="descricao__titulo">Assista do seu jeito</h2>
+            <p class="descricao__texto">Aproveite a tela grande da TV ou assista no tablet, laptop, celular e outros
+                aparelhos. Nossa seleção de cursos não para de crescer.</p>
+        </div>
+
     </section>
 
-    <section id="secao-2">
-        <p>Só o Combo+ oferece Alura+ e Alura Língua juntos para você ter acesso a cursos de diversas áreas da
-            tecnologia e aprender inglês ou espanhol, onde e como quiser.</p>
+    <section class="container secundario">
+        <div clas="container__descricao">
+            <p class="descricao__texto">Só o Combo+ oferece Alura+ e Alura Língua juntos para você ter acesso a cursos
+                de diversas áreas da
+                tecnologia e aprender inglês ou espanhol, onde e como quiser.</p>
 
-        <a href="#"> Assine o Combo+ </a>
-
-        <img src="/imgs/Telas.png" alt="duas telas sobrepostas que mostram alguns conteúdos do site">
+            <a href="#" class="container__botao secundario__botao "> Assine o Combo+ </a>
+        </div>
+        <img src="/imgs/Telas.png" id="telas" alt="telas sobrepostas mostrando conteúdos alura">
     </section>
 
-    <section id="secao-3">
+    <section class="container secundario">
         <img src="/imgs/Notebook.png" alt="imagem ilustrativa em um notebook">
-
-        <h2> Baixe seus cursos</h2>
-        <p>Baixe e assista quando e onde quiser. Assim, seus favoritos estão sempre com você, até mesmo sem internet.
-        </p>
+        <div class="container__descricao">
+            <h2 class="descricao__titulo"> Baixe seus cursos</h2>
+            <p class="descricao__texto">Baixe e assista quando e onde quiser. Assim, seus favoritos estão sempre com
+                você, até mesmo sem internet.
+            </p>
+        </div>
     </section>
 
-    <section id="secao-4">
-        <h2>Disponível nos seus dispositivos</h2>
-        <img src="/imgs/tv.png" alt="icon TV">
-        <img src="/imgs/computador.png" alt="icon computadores">
-        <img src="/imgs/celular.png" alt="icon celular e tablet">
+
+    <section class="dispositivos">
+
+        <h2 class="dispositivos__titulo">Disponível nos seus dispositivos favoritos</h2>
+
+        <ul class="dispositivos__lista">
+            <li><img src="/imgs/tv.png" alt="icon TV">
+                <h3 class="lista-item">TV</h3>
+            </li>
+            <li><img src="/imgs/computador.png" alt="icon computadores">
+                <h3 class="lista-item">Computador</h3>
+            </li>
+            <li><img src="/imgs/celular.png" alt="icon celular e tablet">
+                <h3 class="lista-item">Celular</h3>
+            </li>
+        </ul>
+
     </section>
 
     <footeer>

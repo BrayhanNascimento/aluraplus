@@ -1,103 +1,115 @@
-@font-face {
-    font-family: 'Inter';
-    src: url(../fontes/Inter_28pt-Regular.ttf)format("truetype");
-    font-style: normal;
-    font-display: swap;
-    font-weight: bold;
+:root {
+    --branco-principal: #ffffff;
+    --cinza-secundario: #c0c0c0;
+    --botao-azul: #167bf7;
+    --cor-de-fundo: #00030c;
+    --fonte--principal: 'Inter';
+    --botao-azul-efeito: #3c92fa;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--branco-principal);
+    font-family: var(--fonte--principal);
+    font-size: 18px;
+    font-weight: 400;
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
 }
 
-:root {
-    --branco-principal: #ffffff;
-    --cinza-secundario: #c0c0c0;
-    --botao-azul: #167bf7;
-    --cor-de-fundo: #00030c;
-}
-
-body {
-    background-color: var(--cor-de-fundo);
-    color: var(--branco-principal);
-    font-family: 'Inter';
-    font-size: 16px;
-    font-weight: 400;
-}
-
-main {
-    display: flex;
-    flex-direction: column;
-
-}
 
 .principal {
-    display:flex;
-    justify-content: center;
     background-image: url("/imgs/Background.png");
     background-repeat: no-repeat;
     background-size: contain;
+    align-items: center;
+    text-align: center;
 }
 
 .container {
+    display: grid;
+    grid-template-columns: 50% 50%;
     height: 100vh;
 }
 
-h1 {
-    font-family: 'Inter';
-    font-weight: bold;
-    font-size: 28px;
-    width: 588px;
-    height: 102px;
-    margin: 125px 38px 22px 38px;
-
-}
-
-.botao-container {
+.container__botao {
     display: block;
     background-color: var(--botao-azul);
-    text-align: center;
-    font-size: 16px;
     color: var(--branco-principal);
     border-radius: 5px;
     text-decoration: none;
-
-
-    padding: 16px;
-    width: 512px;
-    margin: 54px 78px 16px 86px;
-
+    padding: 1em;
+    margin-bottom: 1em;
 }
 
-.container-botao {
-    display: block;
-    text-align: center;
-    font-size: 16px;
-    border-radius: 5px;
+.botao_secundario {
+    background-color: transparent;
     border: 2px solid var(--branco-principal);
-    color: var(--branco-principal);
-    text-decoration: none;
-
-     padding: 16px;
-    width: 512px;
-    gap: 16px;
-    margin:16px 78px 16px 86px;
 }
 
-#pmain{
+.container__aviso {
     font-size: 12px;
     color: var(--cinza-secundario);
-    text-align: center;
 }
 
-.combos{
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-content: center;
-    width: 348px;
-    height: 100px;
+.container__caixa {
+    margin: 0em 6em;
+}
 
+.container__imagem {
+    margin: 1em 0 2em 0;
+}
+
+.secao__2 {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+
+}
+
+
+.secundario__imagem {
+    width: 80;
+}
+
+.secundario {
+    justify-content: center;
+    align-items: center;
+    margin: 0 10em;
+}
+
+.descricao__titulo {
+    font-size: 48px;
+    font-family: var(--fonte--principal);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.descricao__texto {
+    color: var(--cinza-secundario);
+}
+
+.secundario__botao {
+    display: inline-block;
+    margin-top: 1em;
+}
+
+#telas {
+    margin-left: 2em;
+}
+
+.dispositivos__lista{
+    display: flex;
+    justify-content: center;
+    margin: 5em 0;
+    list-style: none;
+}
+
+.dispositivos{
+    text-align: center;
 }
